@@ -1,0 +1,57 @@
+.transition-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 10000;
+  pointer-events: none;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.transition-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  transform: translateX(-100%);
+  z-index: 10;
+}
+
+.layer-1 {
+  background: var(--bg-blob-1);
+  opacity: 0.8;
+  z-index: 11;
+}
+
+.layer-2 {
+  background: var(--bg-blob-2);
+  opacity: 0.9;
+  z-index: 12;
+}
+
+.layer-3 {
+  background: #1a1a2e;
+  z-index: 13;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.transition-logo {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: logoPulse 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes logoPulse {
+  from { opacity: 0.6; transform: translateY(0); }
+  to { opacity: 1; transform: translateY(-10px); }
+}

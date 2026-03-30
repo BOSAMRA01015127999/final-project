@@ -1,0 +1,78 @@
+ 
+ 
+ 
+  
+2025 - 2026 
+Final Project 
+T h i r d  g r a d e  
+Final Project 
+الصفالثالث   
+ 
+ 
+2st
+. 
+IT Department 
+Web Programming 
+
+ 
+ 2 
+Project: Full E-commerce Website Project 
+building and deploying a complete E-commerce website.  
+The goal is to apply everything you’ve learned in frontend and backend 
+development through a real-world business simulation. 
+Each student will create an online store (real or fictional), starting from the idea 
+and design, through development, deployment, and final presentation. 
+ 
+Project Objectives 
+• Build a fully responsive online store (mobile, tablet, desktop). 
+• Apply the programming technologies studied. 
+• Implement dynamic data handling and state management. 
+• Deploy the project on a free hosting platform. 
+• Present and document the work professionally. 
+ 
+Technologies 
+• Core: HTML, CSS, JavaScript + Bootstrap or Tailwind. 
+• Advanced Frontend (optional): React or Angular. 
+• Backend : PHP / Laravel / Node.js / WordPress (WooCommerce). 
+• If no backend is used, simulate a database with localStorage or JSON (the 
+website must still be dynamic). 
+ 
+Minimum Requirements 
+• Home Page: Navbar, Hero section, featured products. 
+• Products Page: Grid layout with image, name, price, “Add to Cart” . 
+• Product Details Page 
+• Shopping Cart: Edit quantities, remove items, dynamic total calculation. 
+• Checkout Page: Customer form (no real payment required). 
+• About Us & Contact Us pages 
+• Fully responsive design. 
+• JavaScript interactivity (add/remove items, update totals, mobile menu, 
+etc.). 
+ 
+  
+ 
+ 3 
+Submission Requirements 
+1. Presentation (PowerPoint / Google Slides): 
+Project idea, design, technologies used, key features, challenges, and 
+links. 
+2. Technical Documentation (Word/PDF): 
+Description, setup steps, folder structure, main files explanation, 
+reflection. 
+3. Video Walkthrough (7–10 minutes): 
+o Brief presentation overview 
+o Live demo of the website 
+o Short explanation of important code sections 
+4. Source Code (GitHub Public Repository 
+ 
+             Deadline [ 30/3/2026  ] 
+ 
+      Grading Criteria 
+• Functionality & Code Quality (40%) 
+• Design & Responsiveness (30%) 
+• Presentation & Documentation (20%) 
+• Creativity & Advanced Features (10%) 
+ 
+Best of luck to everyone. I look forward to seeing your creativity and technical 
+growth.  
+ 
+ 

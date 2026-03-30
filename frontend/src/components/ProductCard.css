@@ -1,0 +1,111 @@
+.product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  will-change: transform;
+  z-index: 1;
+}
+
+.product-image-container {
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.25, 0.8, 0.25, 1),
+              filter 0.5s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.12);
+  filter: brightness(0.7);
+}
+
+/* Quick View Overlay */
+.product-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 3;
+}
+
+.product-card:hover .product-overlay {
+  opacity: 1;
+}
+
+.quick-view-btn {
+  transform: translateY(20px);
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+  backdrop-filter: blur(12px) !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 50px !important;
+  font-size: 0.9rem !important;
+}
+
+.product-card:hover .quick-view-btn {
+  transform: translateY(0);
+}
+
+.product-info {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.product-title {
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+  transition: color 0.3s ease;
+}
+
+.product-title:hover {
+  color: var(--accent-hover);
+}
+
+.product-price {
+  color: var(--accent-color);
+  font-weight: 700;
+  font-size: 1.35rem;
+  margin-bottom: auto;
+  letter-spacing: -0.02em;
+}
+
+.view-btn {
+  border-radius: 12px !important;
+  margin-top: 1.5rem !important;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+  background: var(--glass-bg) !important;
+  border-color: var(--glass-border) !important;
+  padding: 1rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.02em !important;
+  text-transform: uppercase !important;
+  font-size: 0.8rem !important;
+}
+
+.view-btn:hover {
+  background: var(--accent-color) !important;
+  border-color: var(--accent-color) !important;
+  color: white !important;
+  transform: translateY(-4px) !important;
+  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.4) !important;
+}
